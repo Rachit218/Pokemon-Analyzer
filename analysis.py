@@ -1,6 +1,6 @@
 import pandas as pd
 
-df = pd.read_csv("C:\\Users\\Dell\\Desktop\\coding\\pokemon_analyzer\\pokemon.csv")
+df = pd.read_csv("pokemon.csv")
 group = df.groupby("Type 1")
 
 def search_pokemon(name):
