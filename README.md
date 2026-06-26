@@ -4,10 +4,6 @@
 
 ---
 
-## Demo
-![demo](assets/demo.gif)
-
----
 
 ## Key features
 - Search Pokémon by exact name and display stats alongside official artwork (dynamic artwork fetched by Pokédex number).  
@@ -21,12 +17,9 @@
 ## Tech Stack
 
 - **Python** – Core programming language
-- **Streamlit** – Interactive dashboard interface
 - **Pandas** – Data manipulation and statistical analysis
 - **NumPy** – Numerical computations
 - **Matplotlib** – Data visualization
-- **HTML / CSS / JavaScript** – UI animations and styling
-- **PokeAPI** – Fetching Pokémon artwork
 - **GitHub** – Version control and project hosting
 
 ---
@@ -45,7 +38,6 @@ pokemon-analyzer/
 - **Data Analysis** – Filtering and aggregating Pokémon statistics using Pandas
 - **Statistical Computation** – Implemented mean, median, mode, standard deviation, min, and max calculations
 - **Data Visualization** – Generated sorted statistical plots using Matplotlib
-- **Interactive UI Development** – Built a dynamic dashboard using Streamlit with conditional dropdown menus
 - **API Integration** – Dynamically retrieved Pokémon artwork using PokeAPI
 - **Software Structuring** – Separated logic into modular files (`app.py`, `analysis.py`)
 
